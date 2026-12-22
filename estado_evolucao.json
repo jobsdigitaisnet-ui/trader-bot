@@ -1,0 +1,32 @@
+{
+    "fase_atual": 1,
+    "data_inicio": "2026-12-15T20:38:05.700424",
+    "historico_fases": [
+        {
+            "fase": 1,
+            "nome": "Validacao e RAG",
+            "status": "ATIVA",
+            "data_inicio": "2026-12-15T20:38:05.702386",
+            "marco_video": "Limite 3-5 min no celular - migrar para nuvem na Fase 4"
+        }
+    ],
+    "proxima_transicao": "2027-01-15",
+    "requisitos_fase_atual": [
+        "Rodar 30 dias em Paper Trading",
+        "Acumular 50 operações na memória dinâmica",
+        "Validar taxa de acerto histórica > 55%"
+    ],
+    "marcos_tecnicos": {
+        "video_celular": {
+            "limite": "3-5 minutos",
+            "resolucao": "1080p",
+            "status": "ATIVO"
+        },
+        "video_nuvem": {
+            "limite": "Ilimitado",
+            "resolucao": "4K",
+            "status": "Fase 4 (Mês 7+)"
+        },
+        "motivo": "RAM do Android limita renderização de muitas cenas em alta resolução"
+    }
+}
